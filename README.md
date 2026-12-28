@@ -1,0 +1,1 @@
+Wraps rsync snapshots across directory globs matching package lockfiles, emitting compact JSON run summaries with a -q quiet mode for cron jobs.
